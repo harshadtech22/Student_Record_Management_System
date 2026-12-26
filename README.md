@@ -6,7 +6,7 @@ A full-stack Student Management System developed using Python Flask, HTML, CSS a
 
 🌐 **Live Website:** Add your deployed Render URL here.
 
-📂 **GitHub Repository:** Add your new web repository URL here.
+📂 **GitHub Repository:(https://github.com/harshadtech22/Student_Record_Management_System_Web_Application.git)
 
 ## Features
 
