@@ -1,0 +1,4 @@
+# Student Record Management System - Requirements
+
+Flask>=3.0.0,<4.0.0
+Flask
