@@ -1,13 +1,12 @@
 from student import (
 	add_student,
-	view_student,
+	view_students,
 	search_student,
 	update_student,
 	delete_student
 )
 
 from file_handler import initialize_file
-
 
 def main():
 	initialize_file()
@@ -23,11 +22,11 @@ def main():
 		print("=================================")
 
 		try:
-			choice = int(input("Enter your choice: "))
+			choice = int(input("Enter your choice: ").strip())
 			if choice == 1:
 				add_student()
 			elif choice == 2:
-				view_student()
+				view_students()
 			elif choice == 3:
 				search_student()
 			elif choice == 4:
